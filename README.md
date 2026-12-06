@@ -1,4 +1,4 @@
-# Sanjay Nanda
+# Sanjay Nanda N J
 
 **AI-native Software Engineer** · Applied AI · Agentic Systems · Full-Stack Engineering
 
