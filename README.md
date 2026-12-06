@@ -1,51 +1,42 @@
-# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="55" height="55" />  Hi there <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="45" height="45" />
+# Sanjay Nanda
 
-![header](https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&text=I%20am%20Sanjay%20Nanda)
+**AI-native Software Engineer** · Applied AI · Agentic Systems · Full-Stack Engineering
 
-- 💻 Full Stack Developer | AI | Crypto
-- 📍 Chennai, India
-- 📚 Currently learning and exploring new technologies..
-- 🛠️ Building AI-powered products for real-world problems..
+I design, build and ship AI-native systems, from enterprise knowledge tools and agentic workflows to the full-stack products around them.
 
-<details open>
-<summary>
-Professional Experience 🧑🏻‍💻
-</summary>
-<br>
+I bring 4+ years of software engineering experience across enterprise systems and startup product development, taking products from architecture through implementation.
 
-### 🚀 Full-Stack Developer & AI Enthusiast
+## Experience
 
-🎯 **Expertise Areas:**
-- **Full-Stack Development:** React, Node.js, TypeScript, FastAPI
-- **AI & Machine Learning:** LLM apps, Gemini, RAG pipelines
-- **Mobile Development:** Flutter, Dart
-- **Data & Infrastructure:** PostgreSQL, Docker, Analytics
+Previously, I was an Associate at BlackRock, working across enterprise software, NLP and AI, digital transformation, and private markets technology.
 
-### 🛠️ Technical Skills & Technologies
+## Engineering capabilities
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,react,nodejs,fastapi,flutter,dart,postgres,mongodb,docker,git&perline=6" alt="Tech stack" />
-  </a>
-</p>
+| Area | Experience and approach |
+| --- | --- |
+| **AI Engineering** | I build LLM applications and RAG pipelines with Gemini, and agentic workflows for enterprise knowledge and intelligent automation. |
+| **Software Engineering** | I architect and build end-to-end products and APIs with Python, TypeScript, React, Node.js and FastAPI. |
+| **Data & Infrastructure** | I work with PostgreSQL, MongoDB and Docker for application data and containerized services. |
+| **Engineering Practices** | I focus on system architecture and AI-assisted development, with security, scalability and observability as engineering priorities. |
 
-</details>
+## Currently exploring
 
-![](./profile-3d-contrib/profile-night-rainbow.svg)
+- **AI tooling:** AI agents and tool calling with LangChain, LangGraph, OpenAI and Anthropic.
+- **Application and infrastructure tooling:** Next.js, Kubernetes, AWS, Azure and GCP.
 
-#
+I’m also exploring AI governance and private AI, with an interest in secure deployments and production-grade AI systems.
 
-<details open>
-<summary>
-Connect With Me 📫
-</summary>
-<br>
+## Connect
 
-<p>
-  <a href="mailto:work@sanjaynanda.dev"><img src="https://img.shields.io/badge/Mail-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Mail" height="28" /></a>&nbsp;
-  <a href="https://sanjaynanda.dev"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" height="28" /></a>&nbsp;
-  <a href="https://github.com/sanjaynandanj"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="28" /></a>
-</p>
+[LinkedIn](https://linkedin.com/in/sanjaynandanj) · [Email](mailto:work@sanjaynanda.dev) · [Portfolio](https://sanjaynanda.dev) · [GitHub](https://github.com/sanjaynandanj)
+
+<details>
+<summary>3D contribution activity</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg">
+  <img src="./profile-3d-contrib/profile-green.svg" alt="Sanjay Nanda’s GitHub contributions shown as a 3D graph" width="100%">
+</picture>
 
 </details>
-
